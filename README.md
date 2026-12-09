@@ -4,6 +4,16 @@
 
 > Vorläufiger Produktname: **EMIL**. Die endgültige Auflösung des Akronyms ist noch offen.
 
+## Einordnung: Keilitz – Smart Living
+
+EMIL wird ausdrücklich als Bestandteil des übergeordneten Angebots **Keilitz – Smart Living** entwickelt. EMIL ist damit kein isoliertes Einzelprodukt und keine eigenständige Smart-Home-Insel, sondern ein zentraler Intelligenzbaustein innerhalb eines zusammenhängenden Smart-Living-Gesamtkonzepts.
+
+**Keilitz – Smart Living** bildet den übergeordneten Rahmen für intelligente Wohn- und Arbeitsumgebungen, individuelle Kundenlösungen, technische Ausstattung, Installationen, Automatisierung und KI-gestützte Dienste.
+
+**EMIL** übernimmt darin die Rolle der zentralen Haushaltsintelligenz und des persönlichen KI-Assistenten. Es soll – sofern vom Kunden gewünscht und technisch freigegeben – unterschiedliche Komponenten, Geräte, Systeme und Dienste des Smart-Living-Umfelds intelligent miteinander verbinden.
+
+Die konkrete Abgrenzung zu weiteren Smart-Living-Produkten, Dienstleistungen und Angebotsmodulen wird im Gesamtkonzept von Keilitz festgelegt. EMIL darf diese übergeordneten Bereiche weder ersetzen noch deren Grenzen eigenmächtig definieren.
+
 ## Produktidee
 
 EMIL ist nicht lediglich eine Sprachsteuerung, ein Chatbot oder eine Erweiterung von Home Assistant. EMIL bildet die übergeordnete Intelligenz eines Haushalts. Es verbindet – abhängig von den erteilten Berechtigungen – Bewohner, Räume, Geräte, Informationen, Dienste und Aufgaben zu einem gemeinsamen Kontext.
@@ -14,6 +24,8 @@ Zum Produkt gehört ein persönlicher Assistent, über den die Bewohner natürli
 
 ## Leitprinzipien
 
+- **Teil des Gesamtkonzepts:** EMIL wird konsequent im Rahmen von Keilitz – Smart Living geplant, gestaltet, integriert und weiterentwickelt.
+- **Zusammenspiel statt Insellösung:** Schnittstellen zu weiteren Smart-Living-Komponenten und Dienstleistungen werden von Beginn an berücksichtigt.
 - **Local-first:** Grundlegende Funktionen und die Kontrolle über private Haushaltsdaten bleiben lokal betreibbar.
 - **Hybrid, nicht cloudabhängig:** Cloud-KI kann optional und gezielt für freigegebene Aufgaben genutzt werden.
 - **Persönlich:** Identität, Name, Stimme, Erscheinungsbild und Persönlichkeit des Assistenten sind konfigurierbar.
@@ -45,6 +57,8 @@ Zentrale Steuerungsdokumente:
 
 ## Status
 
+- **Übergeordnetes Angebot:** Keilitz – Smart Living
+- **Rolle innerhalb des Angebots:** Zentrale Haushaltsintelligenz mit persönlichem KI-Assistenten
 - **Phase:** Produktkonzept und Anforderungsdefinition
 - **Implementierung:** Noch nicht begonnen
 - **Produktname:** EMIL (vorläufig festgelegt)
