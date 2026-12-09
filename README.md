@@ -40,6 +40,7 @@ Zum Produkt gehört ein persönlicher Assistent, über den die Bewohner natürli
 
 1. [Produktvision und Anforderungen](docs/01-product-vision/README.md)
 2. [Systemarchitektur](docs/02-architecture/README.md)
+   - [Prototyp-Zielarchitektur](docs/02-architecture/prototype-target-architecture.md)
 3. [Identität und Persönlichkeit](docs/03-identity-personality/README.md)
 4. [KI und Modell-Routing](docs/04-ai-model-routing/README.md)
 5. [Gedächtnis und Lernen](docs/05-memory-learning/README.md)
@@ -59,9 +60,11 @@ Zentrale Steuerungsdokumente:
 
 - **Übergeordnetes Angebot:** Keilitz – Smart Living
 - **Rolle innerhalb des Angebots:** Zentrale Haushaltsintelligenz mit persönlichem KI-Assistenten
-- **Phase:** Produktkonzept und Anforderungsdefinition
+- **Phase:** Technisches Konzept und Anforderungsdefinition
 - **Implementierung:** Noch nicht begonnen
 - **Produktname:** EMIL (vorläufig festgelegt)
 - **Akronym-Auflösung:** Offen
+- **Prototyp-Ziel:** Laptop-Entwicklung, Weboberfläche für PC und Tablet, interaktiver 3D-Avatar
+- **KI-Betrieb:** Local-first, lokale KI und optionale Cloud-KI; konkrete Laufzeitplatzierung offen
 
 Alle konzeptionellen und technischen Projektdokumente werden auf Deutsch geführt. Quellcode, APIs und technische Bezeichner können den üblichen englischen Konventionen folgen.
