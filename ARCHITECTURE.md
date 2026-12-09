@@ -2,7 +2,20 @@
 
 Dieses Dokument beschreibt zunächst Architekturprinzipien und Verantwortungsgrenzen. Es ist noch kein verbindlicher Technologie- oder Implementierungsentwurf.
 
-## 1. Zentrales Architekturmodell
+## 1. Einordnung in Keilitz – Smart Living
+
+EMIL wird als Bestandteil des übergeordneten Angebots **Keilitz – Smart Living** entwickelt. Die Architektur muss deshalb nicht nur die internen EMIL-Komponenten berücksichtigen, sondern auch das Zusammenspiel mit weiteren Smart-Living-Produkten, Installationen, Geräten und Dienstleistungen ermöglichen.
+
+EMIL ist die zentrale Haushaltsintelligenz innerhalb seines eigenen Verantwortungsbereichs. Es ist jedoch nicht automatisch die zentrale technische Instanz für sämtliche Angebote von Keilitz – Smart Living. Übergreifende Produktgrenzen und Verantwortlichkeiten werden im Gesamtkonzept festgelegt.
+
+Die Architektur soll:
+- offene und klar definierte Integrationsmöglichkeiten vorsehen;
+- optionale Komponenten unterstützen, statt eine feste Komplettinstallation vorauszusetzen;
+- vorhandene Kundeninstallationen berücksichtigen;
+- Integrationen austauschbar halten und unnötige Abhängigkeiten vermeiden;
+- eine spätere Zusammenarbeit mit weiteren Smart-Living-Produkten ermöglichen.
+
+## 2. Zentrales Architekturmodell
 
 EMIL ist die übergeordnete Haushaltsintelligenz. Innerhalb der Plattform gibt es einen gemeinsamen persönlichen Hausassistenten, über den die Bewohner natürlich mit EMIL interagieren.
 
@@ -10,27 +23,34 @@ Der Assistent hat eine gemeinsame, konfigurierbare Identität und Persönlichkei
 
 ```mermaid
 flowchart TB
+    K[Keilitz – Smart Living<br/>Übergeordnetes Produkt- und Leistungsökosystem]
+    X[Weitere Smart-Living-Komponenten<br/>Produkte · Installationen · Dienste]
+    E[EMIL<br/>Zentrale Haushaltsintelligenz]
     H[Bewohner und autorisierte Nutzer]
-    I[Interaktionskanäle: Sprache, App, Web, Display]
+    I[Interaktionskanäle<br/>Sprache · App · Web · Display]
     A[Gemeinsamer persönlicher Hausassistent]
-    C[EMIL Core: Kontext, Koordination, Planung]
-    U[Bewohnerprofile: Identität, Einstellungen, Rechte]
+    C[EMIL Core<br/>Kontext · Koordination · Planung]
+    U[Bewohnerprofile<br/>Identität · Einstellungen · Rechte]
     P[Policy- und Berechtigungsprüfung]
     M[Haushaltswissen und getrennte persönliche Bereiche]
     R[KI- und Modell-Routing]
     S[Skills und Integrationen]
-    D[Geräte, Räume, Dienste, Home Assistant]
+    D[Geräte · Räume · Dienste · Home Assistant]
+    K --> E
+    K --> X
     H --> I --> A --> C
+    E --> C
     C <--> U
     C <--> P
     C <--> M
     C <--> R
     C <--> S --> D
+    X <--> S
 ```
 
-Die Darstellung ist konzeptionell. Sie legt weder Prozesse noch Programmiersprachen, Laufzeitumgebungen oder konkrete Netzwerkprotokolle fest.
+Die Darstellung ist konzeptionell. Sie legt weder Prozesse noch Programmiersprachen, Laufzeitumgebungen oder konkrete Netzwerkprotokolle fest. Die Verbindung zu weiteren Smart-Living-Komponenten ist eine Integrationsmöglichkeit, keine bereits festgelegte technische Kopplung.
 
-## 2. Verantwortungsbereiche
+## 3. Verantwortungsbereiche
 
 ### EMIL Core
 Zentrale Koordination von Kontext, Aufgaben, Ereignissen, Planungen und delegierten Tätigkeiten. Der Core verwaltet die Haushaltszusammenhänge und stellt sicher, dass Daten und Aktionen nur im zulässigen Kontext verwendet werden.
@@ -54,10 +74,12 @@ Verwaltung von gemeinsamem Haushaltskontext, Bewohnerprofilen, bestätigten Prä
 Auswahl lokaler oder optionaler Cloud-Modelle je nach Aufgabe, Datenschutzvorgabe, Verfügbarkeit und Konfiguration. Sicherheits- und Berechtigungsregeln gelten unabhängig vom verwendeten Modell.
 
 ### Skills und Integrationen
-Modulare Fähigkeiten und externe Systeme. Jede Integration erhält nur die für ihren Zweck notwendigen Rechte. Home Assistant ist eine Integration unter mehreren möglichen.
+Modulare Fähigkeiten und externe Systeme. Jede Integration erhält nur die für ihren Zweck notwendigen Rechte. Home Assistant ist eine Integration unter mehreren möglichen. Weitere Schnittstellen zum Keilitz-Smart-Living-Ökosystem werden nach Bedarf und mit klaren Verantwortungsgrenzen ergänzt.
 
-## 3. Architekturprinzipien
+## 4. Architekturprinzipien
 
+- EMIL bleibt in Produktvision und Architektur an Keilitz – Smart Living ausgerichtet.
+- Integrationen in das Smart-Living-Ökosystem erfolgen über klar definierte Schnittstellen und Berechtigungen.
 - Lokale Kontrolle und lokale Grundfunktionen haben Vorrang.
 - Cloud-Aufrufe sind optional, transparent konfigurierbar und auf notwendige Daten zu begrenzen.
 - Identität, Authentifizierung, Autorisierung und Aktionsfreigabe sind getrennte Konzepte.
@@ -67,7 +89,8 @@ Modulare Fähigkeiten und externe Systeme. Jede Integration erhält nur die für
 - Kritische Aktionen benötigen zusätzliche Schutzmechanismen.
 - Gemeinsamer Haushaltskontext und private Bewohnerdaten bleiben logisch und technisch getrennt.
 - Komponenten und Integrationen müssen austauschbar bleiben.
+- Kundeninstallationen sollen modular konfigurierbar sein; eine vollständige EMIL- oder Smart-Living-Ausstattung darf nicht vorausgesetzt werden.
 
-## 4. Noch offen
+## 5. Noch offen
 
-Die konkrete Aufteilung in Dienste, Prozesse und Laufzeitkomponenten wird erst nach Abschluss der Produktanforderungen festgelegt. Ebenso offen sind Programmiersprachen, Datenbanken, Message Broker, Sprachkomponenten, Verfahren zur Identitätsfeststellung und Deployment-Ziele.
+Die konkrete Aufteilung in Dienste, Prozesse und Laufzeitkomponenten wird erst nach Abschluss der Produktanforderungen festgelegt. Ebenso offen sind Programmiersprachen, Datenbanken, Message Broker, Sprachkomponenten, Verfahren zur Identitätsfeststellung, Deployment-Ziele und die konkreten Integrationsverträge innerhalb von Keilitz – Smart Living.
