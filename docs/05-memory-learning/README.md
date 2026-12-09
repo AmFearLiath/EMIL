@@ -465,6 +465,6 @@ Der Gedächtnis-Prototyp ist erfolgreich, wenn:
 9. Welche Backup- und Löschfristen gelten für produktive Installationen?
 10. Welche Verwaltungsansichten benötigt der Haushalt?
 
-## 18. Nächster Konzeptschritt
+## 18. Weiterführendes Konzept
 
-Als nächstes folgt **Proaktive Intelligenz**. Dort wird festgelegt, wie EMIL aus freigegebenem Kontext und bestätigten Routinen eigenständig Vorschläge machen, Aufgaben überwachen und innerhalb klarer Grenzen handeln darf – einschließlich Autonomiestufen, Ruhezeiten, Rückfragen, Eskalationen und jederzeit widerrufbarer Delegation.
+- [Proaktive Intelligenz](../06-proactive-intelligence/README.md) – Autonomiestufen, Delegationen, Regeln, Ereignisse, Benachrichtigungen, Risikogrenzen, Widerruf und Aufgabensteuerung.
