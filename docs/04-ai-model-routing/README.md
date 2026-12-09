@@ -431,6 +431,6 @@ Es wird noch kein Framework für Agenten, kein Vektorstore und kein Modellanbiet
 9. Welche Modellfähigkeiten sind für den ersten Prototyp zwingend?
 10. Welche Qualitätsmetriken und Testdatensätze gelten für Deutsch?
 
-## 18. Nächster Konzeptschritt
+## 18. Weiterführendes Konzept
 
-Als nächstes wird **Gedächtnis und Lernen** ausgearbeitet. Dabei müssen gemeinsames Haushaltswissen, persönliche Bewohnererinnerungen, Gesprächshistorie, bestätigte Präferenzen und bloße Vermutungen sauber voneinander getrennt werden. Ebenso werden Speicherregeln, Quellen, Aktualisierung, Ablauf, Einsicht, Korrektur und Widerruf definiert.
+- [Gedächtnis und Lernen](../05-memory-learning/README.md) – Gedächtnisebenen, Wissensarten, Datenbereiche, Herkunft, Speicherung, Abruf, Lernen, Aktualisierung, Widerruf und Löschung.
