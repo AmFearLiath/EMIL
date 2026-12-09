@@ -42,6 +42,7 @@ Zum Produkt gehört ein persönlicher Assistent, über den die Bewohner natürli
 2. [Systemarchitektur](docs/02-architecture/README.md)
    - [Prototyp-Zielarchitektur](docs/02-architecture/prototype-target-architecture.md)
 3. [Identität und Persönlichkeit](docs/03-identity-personality/README.md)
+   - [Visuelles Avatar-Konzept und 3D-Pipeline](docs/03-identity-personality/avatar-visual-konzept.md)
 4. [KI und Modell-Routing](docs/04-ai-model-routing/README.md)
 5. [Gedächtnis und Lernen](docs/05-memory-learning/README.md)
 6. [Proaktive Intelligenz](docs/06-proactive-intelligence/README.md)
