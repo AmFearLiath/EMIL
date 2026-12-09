@@ -593,6 +593,6 @@ RBAC (rollenbasierte Zugriffskontrolle) kann typische Zuständigkeiten abbilden.
 
 ## 21. Nächster Konzeptschritt
 
-Als nächstes folgt **Sicherheit und Vertrauen**. Dort werden die Schutzmechanismen über das Berechtigungsmodell hinaus konkretisiert: Bedrohungsmodell, Prompt-Injection, untrusted Inhalte, Skill-Sandboxing, Geheimnisse, sichere Updates, Netzwerkgrenzen, Notfallverhalten, Audit und Sicherheitstests.
+Als nächstes folgt **[Sicherheit und Vertrauen](../08-security-trust/README.md)**. Dort werden die Schutzmechanismen über das Berechtigungsmodell hinaus konkretisiert: Bedrohungsmodell, Prompt-Injection, nicht vertrauenswürdige Inhalte, Skill-Sandboxing, Geheimnisse, sichere Updates, Netzwerkgrenzen, Notfallverhalten, Audit und Sicherheitstests.
 
 Ziel ist eine Architektur, in der Sicherheit nicht von gut formulierten Prompts abhängt, sondern an jeder relevanten Systemgrenze technisch erzwungen wird.
