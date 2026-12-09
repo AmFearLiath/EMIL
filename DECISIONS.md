@@ -18,9 +18,24 @@ Dieses Dokument hält bestätigte Entscheidungen und noch offene Punkte fest. Vo
 | D-010 | Erweiterbarkeit | Skills und Integrationen sollen modular aufgebaut werden. | Anforderung bestätigt |
 | D-011 | Assistentenmodell | Ein gemeinsamer persönlicher Hausassistent dient als zentrale Interaktionsinstanz für die Bewohner eines Haushalts. | Bestätigt |
 | D-012 | Bewohnerkontext | Der gemeinsame Assistent berücksichtigt individuelle Bewohnerprofile, persönliche Berechtigungen und getrennte private Informationen. | Produktanforderung bestätigt |
+| D-013 | Produktportfolio | EMIL ist ein Bestandteil des übergeordneten Angebots Keilitz – Smart Living und wird konsequent in dessen Gesamtkonzept eingebettet. | Bestätigt |
+
+## Einordnung in Keilitz – Smart Living
+
+Keilitz – Smart Living ist der übergeordnete Produkt- und Leistungsrahmen. EMIL ist darin die zentrale Haushaltsintelligenz mit persönlichem KI-Assistenten.
+
+Daraus folgen verbindliche Leitlinien für die weitere Konzeption:
+
+- Produktentscheidungen für EMIL müssen mit der Ausrichtung und den Zielen von Keilitz – Smart Living vereinbar sein.
+- EMIL muss Schnittstellen und Zusammenspiel mit weiteren Smart-Living-Komponenten, Installationen, Geräten und Dienstleistungen berücksichtigen.
+- EMIL darf nicht als isolierte Insellösung entwickelt werden.
+- EMIL ersetzt nicht automatisch andere Produkte, Installationsleistungen oder Dienstleistungen des Smart-Living-Angebots.
+- Die genaue Aufteilung von Verantwortlichkeiten, Funktionen und Produktgrenzen wird im Gesamtkonzept von Keilitz – Smart Living abgestimmt.
+- Kundenlösungen müssen modular bleiben: Nicht jeder Kunde muss alle Smart-Living-Komponenten oder alle EMIL-Funktionen einsetzen.
 
 ## Zentrale Produktabgrenzung
 
+- **Keilitz – Smart Living** ist der übergeordnete Angebots- und Produktkontext.
 - **EMIL** ist die Plattform und zentrale Haushaltsintelligenz: Sie verwaltet Kontext, Wissen, Gedächtnis, Berechtigungen, Planung, Koordination, KI-Routing, Skills und Integrationen.
 - **Der persönliche Hausassistent** ist die gemeinsame, natürliche Interaktionsinstanz innerhalb von EMIL. Seine Identität, sein Name, seine Stimme, sein Erscheinungsbild und seine Persönlichkeit sind konfigurierbar.
 - **Die Bewohnerprofile** bilden individuelle Identitäten, Einstellungen, Berechtigungen und persönliche Datenbereiche ab. Ein gemeinsamer Assistent bedeutet ausdrücklich nicht, dass alle Bewohner dieselben Informationen erhalten oder dieselben Aktionen ausführen dürfen.
@@ -35,6 +50,7 @@ Dieses Dokument hält bestätigte Entscheidungen und noch offene Punkte fest. Vo
 - Konkrete Hardware-, Sprach- und Modelltechnologien.
 - Technische Architektur, Datenhaltung und Deployment-Varianten.
 - Produktpakete, Lizenzierung und Geschäftsmodell.
+- Die konkrete Produkt- und Leistungsstruktur von Keilitz – Smart Living sowie die Schnittstellen zu weiteren Angeboten.
 
 ## Entscheidungsregeln
 
@@ -42,3 +58,4 @@ Dieses Dokument hält bestätigte Entscheidungen und noch offene Punkte fest. Vo
 2. Vorschläge und offene Fragen bleiben als solche gekennzeichnet.
 3. Sicherheits- und Datenschutzanforderungen dürfen nicht durch Komfortentscheidungen stillschweigend abgeschwächt werden.
 4. Architekturentscheidungen müssen die Produktvision und die Anforderungen aus den Fachkonzepten erfüllen.
+5. EMIL-Entscheidungen müssen zusätzlich auf ihre Vereinbarkeit mit Keilitz – Smart Living geprüft werden.
