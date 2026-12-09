@@ -87,6 +87,7 @@ EMIL Core, Datenhaltung und KI-Laufzeit müssen nicht auf demselben physischen G
 - [Gedächtnis und Lernen](docs/05-memory-learning/README.md)
 - [Proaktive Intelligenz](docs/06-proactive-intelligence/README.md)
 - [Haushalt und Berechtigungen](docs/07-household-permissions/README.md)
+- [Sicherheit und Vertrauen](docs/08-security-trust/README.md)
 
 ## 7. Noch offen
 
