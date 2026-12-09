@@ -85,6 +85,7 @@ EMIL Core, Datenhaltung und KI-Laufzeit müssen nicht auf demselben physischen G
 - [Identität, Persönlichkeit und Avatar](docs/03-identity-personality/README.md)
 - [KI, Modell-Routing und Gesprächsarchitektur](docs/04-ai-model-routing/README.md)
 - [Gedächtnis und Lernen](docs/05-memory-learning/README.md)
+- [Proaktive Intelligenz](docs/06-proactive-intelligence/README.md)
 
 ## 7. Noch offen
 
