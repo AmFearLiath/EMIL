@@ -457,4 +457,4 @@ Die konkrete Bibliothek oder Plattform wird erst nach einem Machbarkeitstest aus
 
 ## 18. Nächster Konzeptschritt
 
-Als nächstes folgt **Haushalt und Berechtigungen**. Dort wird das Rollen-, Identitäts- und Freigabemodell konkretisiert: Haushaltsadministration, Erwachsene, Kinder, Gäste, gewerbliche Nutzer, private Datenbereiche, temporäre Rechte und die Frage, wer welche Delegationen erteilen oder widerrufen darf.
+Als nächstes folgt **[Haushalt und Berechtigungen](../07-household-permissions/README.md)**. Dort wird das Rollen-, Identitäts- und Freigabemodell konkretisiert: Haushaltsadministration, Erwachsene, Kinder, Gäste, gewerbliche Nutzer, private Datenbereiche, temporäre Rechte und die Frage, wer welche Delegationen erteilen oder widerrufen darf.
