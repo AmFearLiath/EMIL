@@ -180,6 +180,6 @@ Inspiration durch bestehende Projekte ist möglich. Code, Modelle, Grafiken, Ani
 9. Welche Mindestanforderungen gelten für Tablets und ältere Browser?
 10. Welche visuellen Zustände sind für den ersten Prototyp zwingend erforderlich?
 
-## 10. Nächster Konzeptschritt
+## 10. Vertiefende Avatar-Konzepte
 
-Als nächstes werden das konkrete Avatar-Zielbild und die technische Avatar-Pipeline ausgearbeitet: Stilrichtung, Modellanforderungen, Rig, Gesichtsausdruck, Animationen, Audio-Synchronisation, Browser-Rendering und Performanceprofile. Erst danach wird die konkrete 3D-Technologie anhand nachvollziehbarer Kriterien ausgewählt.
+- [Visuelles Avatar-Konzept und 3D-Pipeline](avatar-visual-konzept.md) – empfohlene Stilrichtung, Zustandsprioritäten, Asset-Anforderungen, Lip-Sync, Browser-Performance, Technologieprüfung und Abnahmekriterien.
