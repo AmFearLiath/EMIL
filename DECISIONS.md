@@ -16,12 +16,20 @@ Dieses Dokument hält bestätigte Entscheidungen und noch offene Punkte fest. Vo
 | D-008 | Berechtigungen | Deny-by-default: Rechte und Datenzugriffe müssen explizit gewährt werden. | Bestätigt |
 | D-009 | Home Assistant | Home Assistant ist eine Integration und nicht die Grundlage oder Identität von EMIL. | Bestätigt |
 | D-010 | Erweiterbarkeit | Skills und Integrationen sollen modular aufgebaut werden. | Anforderung bestätigt |
+| D-011 | Assistentenmodell | Ein gemeinsamer persönlicher Hausassistent dient als zentrale Interaktionsinstanz für die Bewohner eines Haushalts. | Bestätigt |
+| D-012 | Bewohnerkontext | Der gemeinsame Assistent berücksichtigt individuelle Bewohnerprofile, persönliche Berechtigungen und getrennte private Informationen. | Produktanforderung bestätigt |
+
+## Zentrale Produktabgrenzung
+
+- **EMIL** ist die Plattform und zentrale Haushaltsintelligenz: Sie verwaltet Kontext, Wissen, Gedächtnis, Berechtigungen, Planung, Koordination, KI-Routing, Skills und Integrationen.
+- **Der persönliche Hausassistent** ist die gemeinsame, natürliche Interaktionsinstanz innerhalb von EMIL. Seine Identität, sein Name, seine Stimme, sein Erscheinungsbild und seine Persönlichkeit sind konfigurierbar.
+- **Die Bewohnerprofile** bilden individuelle Identitäten, Einstellungen, Berechtigungen und persönliche Datenbereiche ab. Ein gemeinsamer Assistent bedeutet ausdrücklich nicht, dass alle Bewohner dieselben Informationen erhalten oder dieselben Aktionen ausführen dürfen.
 
 ## Noch nicht entschieden
 
 - Endgültige Auflösung des Produktnamens EMIL als Akronym.
-- Ob es neben dem Haushaltsassistenten mehrere persönliche Assistentenprofile pro Haushalt geben kann.
-- Wie persönliche Assistenten einzelnen Bewohnern zugeordnet werden.
+- Wie die Identität eines sprechenden Bewohners zuverlässig festgestellt wird und wann eine zusätzliche Authentifizierung erforderlich ist.
+- Welche Informationen zum gemeinsamen Haushaltswissen gehören und welche strikt privat bleiben.
 - Welche Fähigkeiten EMIL selbst zentral bereitstellt und welche über Skills ergänzt werden.
 - Konkrete Autonomiestufen und deren Berechtigungsmodell.
 - Konkrete Hardware-, Sprach- und Modelltechnologien.
