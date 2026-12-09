@@ -4,12 +4,15 @@
 
 EMIL ist eine zentrale, adaptive Haushaltsintelligenz. EMIL erfasst und verknüpft – stets im Rahmen ausdrücklich erteilter Berechtigungen – Informationen über den Haushalt, seine Bewohner, Räume, Geräte, Dienste, Ereignisse und Aufgaben.
 
-EMIL beinhaltet einen persönlichen KI-Assistenten für den Haushalt. Dieser Assistent ist die natürliche, dialogorientierte und personalisierbare Schnittstelle zur Haushaltsintelligenz.
+EMIL beinhaltet einen gemeinsamen persönlichen KI-Assistenten für den Haushalt. Dieser Assistent ist die natürliche, dialogorientierte und personalisierbare Schnittstelle zur Haushaltsintelligenz.
 
 Die Plattform und der persönliche Assistent sind bewusst nicht dasselbe:
 
 - **EMIL als Plattform:** Haushaltskontext, Gedächtnis, Berechtigungen, Planung, Koordination, KI-Routing, Skills und Integrationen.
-- **Persönlicher Assistent:** Identität, Name, Stimme, Erscheinungsbild, Persönlichkeit und Dialog mit den Bewohnern.
+- **Persönlicher Hausassistent:** Eine gemeinsame Identität für den Haushalt mit konfigurierbarem Namen, Stimme, Erscheinungsbild und Charakter. Über ihn interagieren die Bewohner mit EMIL.
+- **Bewohnerprofile:** Individuelle Identitäten, Rollen, Einstellungen, Berechtigungen und persönliche Informationsbereiche. Der gemeinsame Assistent passt seinen Kontext und seine Antworten an den jeweiligen Bewohner an.
+
+Ein gemeinsamer Assistent bedeutet ausdrücklich nicht, dass alle Bewohner dieselben Informationen sehen oder dieselben Aktionen ausführen dürfen.
 
 ## 2. Produktziel
 
@@ -24,7 +27,26 @@ EMIL soll nicht bloß Befehle entgegennehmen. Es soll relevante Zusammenhänge e
 
 Die konkreten Produktvarianten und Unterschiede zwischen privaten und gewerblichen Installationen sind noch auszuarbeiten.
 
-## 4. Kernfähigkeiten
+## 4. Interaktions- und Bewohnermodell
+
+### Ein gemeinsamer Hausassistent
+- Ein Haushalt besitzt zunächst einen gemeinsamen persönlichen Hausassistenten mit einer einheitlichen, konfigurierbaren Identität und Persönlichkeit.
+- Die Bewohner sprechen über unterschiedliche Kanäle mit derselben Assistenteninstanz, beispielsweise über Sprachsatelliten, Smartphone, PC oder Display.
+- Der Assistent kann Bewohner individuell ansprechen und deren freigegebene Einstellungen und Präferenzen berücksichtigen.
+
+### Individuelle Bewohnerkontexte
+- EMIL muss erkennen beziehungsweise feststellen können, welcher Bewohner eine Anfrage stellt.
+- Jeder Bewohner erhält ein eigenes Profil mit individuellen Rechten und Einstellungen.
+- Private Informationen, persönliche Gespräche und persönliche Aufgaben dürfen nicht automatisch zu gemeinsamem Haushaltswissen werden.
+- Gemeinsame Haushaltsinformationen und persönliche Datenbereiche müssen getrennt verwaltet werden.
+- Unsichere Identitätserkennung darf nicht zu Zugriff auf geschützte Informationen oder kritischen Aktionen führen. Bei Bedarf ist eine zusätzliche Authentifizierung erforderlich.
+
+### Gäste und temporäre Nutzer
+- Gäste erhalten standardmäßig keinen Zugriff auf persönliche Bewohnerdaten.
+- Temporäre Zugänge müssen ausdrücklich erteilt, eingeschränkt und wieder entzogen werden können.
+- Umfang und Dauer von Gastberechtigungen sind konfigurierbar.
+
+## 5. Kernfähigkeiten
 
 ### Kontext und Verständnis
 - Haushaltsstruktur mit Bewohnern, Räumen, Geräten und Diensten abbilden.
@@ -36,7 +58,7 @@ Die konkreten Produktvarianten und Unterschiede zwischen privaten und gewerblich
 - Natürliche Sprach- und Textinteraktion ermöglichen.
 - Name, Stimme, Avatar und Persönlichkeit konfigurierbar machen.
 - Unterschiedliche Interaktionskanäle unterstützen.
-- Zuordnung zu Haushalt und Bewohnern konzeptionell ausarbeiten.
+- Gemeinsame Assistentenidentität mit individuellen Bewohnerkontexten verbinden.
 
 ### Organisation und Aufgaben
 - Erinnerungen, Termine und Aufgaben verwalten.
@@ -55,7 +77,7 @@ Die konkreten Produktvarianten und Unterschiede zwischen privaten und gewerblich
 - Integrationen unabhängig voneinander aktivieren, konfigurieren und widerrufen.
 - Home Assistant als eine mögliche Integration anbinden, ohne davon abhängig zu sein.
 
-## 5. Nicht-Ziele
+## 6. Nicht-Ziele
 
 - EMIL ist keine bloße Kopie eines Sprachassistenten.
 - EMIL ist keine reine Chat-Oberfläche.
@@ -63,7 +85,7 @@ Die konkreten Produktvarianten und Unterschiede zwischen privaten und gewerblich
 - EMIL soll keine pauschale Cloud-Pflicht voraussetzen.
 - EMIL soll keine unkontrollierte oder nicht nachvollziehbare Autonomie erhalten.
 
-## 6. Qualitätsanforderungen
+## 7. Qualitätsanforderungen
 
 - Datenschutz und Datensparsamkeit.
 - Verständliche und nachvollziehbare Aktionen.
@@ -73,10 +95,10 @@ Die konkreten Produktvarianten und Unterschiede zwischen privaten und gewerblich
 - Barrierearme, natürliche Interaktion.
 - Wartbarkeit, Testbarkeit und sichere Aktualisierbarkeit.
 
-## 7. Offene Produktfragen
+## 8. Offene Produktfragen
 
-1. Ist der persönliche Assistent ein gemeinsames Haushaltsprofil oder kann jeder Bewohner einen eigenen Assistenten erhalten?
-2. Wie interagieren Bewohner mit demselben Assistenten, ohne Identität und persönliche Daten zu vermischen?
+1. Wie wird die Identität eines sprechenden Bewohners zuverlässig festgestellt?
+2. Welche Informationen dürfen zum gemeinsamen Haushaltswissen gehören und welche müssen strikt privat bleiben?
 3. Welche Fähigkeiten gehören zum EMIL-Kern und welche werden als Skills bereitgestellt?
 4. Welche Aufgaben darf EMIL dauerhaft beobachten, und welche nur auf ausdrücklichen Auftrag?
 5. Wie werden Vorschläge, Rückfragen, Delegationen und abgeschlossene Aufgaben sichtbar gemacht?
